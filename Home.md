@@ -15,7 +15,6 @@ ConvertLite is a user-friendly file conversion tool designed to make converting 
 5. [How to Use ConvertLite](#how-to-use-convertlite)
 6. [Troubleshooting](#troubleshooting)
 7. [Contributing](#contributing)
-8. [License](#license)
 
 ## Introduction
 
@@ -51,7 +50,3 @@ Encountered an issue? The [Troubleshooting](https://github.com/TRC-Loop/ConvertL
 ## Contributing
 
 Interested in contributing to ConvertLite? We welcome contributions of all forms. Please read our [Contributing Guide](https://github.com/TRC-Loop/ConvertLite/CONTRIBUTING.md) for more information on how to get started.
-
-## License
-
-ConvertLite is released under the MIT License. For more details, check the [LICENSE](https://github.com/TRC-Loop/ConvertLite/LICENSE) file in the repository.
