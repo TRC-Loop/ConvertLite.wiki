@@ -54,4 +54,4 @@ Interested in contributing to ConvertLite? We welcome contributions of all forms
 
 ## License
 
-ConvertLite is released under the MIT License. For more details, check the [LICENSE](https://github.com/TRC-Loop/ConvertLite/LICENSE.md) file in the repository.
+ConvertLite is released under the MIT License. For more details, check the [LICENSE](https://github.com/TRC-Loop/ConvertLite/LICENSE) file in the repository.
